@@ -1,0 +1,966 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260505190411YRFT8M</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260505190411TP797L</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>VisualizARTE</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Verónica Hevia Roces</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Concrección curricular de la SdA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778000476796</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1777916233220-ynt9x6ymp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Introducción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777916233220-ynt9x6ymp</odePageId>
+      <odeBlockId>block-1777918503882-jh5t3v3u6</odeBlockId>
+      <blockName>Introducción</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777916233220-ynt9x6ymp</odePageId>
+          <odeBlockId>block-1777918503882-jh5t3v3u6</odeBlockId>
+          <odeIdeviceId>idevice-1777918503875-vq7gl8bj4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La Situación de Aprendizaje “VisualizARTE” está dirigida al alumnado de 6º de Educación Primaria, dentro del marco de la acción tutorial y con un enfoque interdisciplinar. En su desarrollo participan <strong>áreas como Educación en Valores Cívicos y Éticos, Educación Artística y Lengua Castellana y Literatura,</strong> así como el uso transversal de la competencia digital.</p>
+<p style="text-align: justify;">La organización del alumnado se basa en distintos tipos de agrupamientos para favorecer la participación y la inclusión. Se trabajará en <strong>gran grupo</strong> para la presentación de actividades y puesta en común, en <strong>trabajo individual</strong> para los procesos de reflexión personal y elaboración del proyecto, y en <strong>pequeños grupos</strong> para compartir ideas y apoyarse entre iguales.</p>
+<p style="text-align: justify;">Las actividades se desarrollarán principalmente en el <strong>aula ordinaria</strong>, así como en el aula de informática cuando sea necesario el uso de herramientas digitales para la creación de los productos.</p>
+<p style="text-align: justify;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777918503875-vq7gl8bj4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La Situación de Aprendizaje “VisualizARTE” está dirigida al alumnado de 6º de Educación Primaria, dentro del marco de la acción tutorial y con un enfoque interdisciplinar. En su desarrollo participan <strong>áreas como Educación en Valores Cívicos y Éticos, Educación Artística y Lengua Castellana y Literatura,</strong> así como el uso transversal de la competencia digital.</p>\n<p style=\"text-align: justify;\">La organización del alumnado se basa en distintos tipos de agrupamientos para favorecer la participación y la inclusión. Se trabajará en <strong>gran grupo</strong> para la presentación de actividades y puesta en común, en <strong>trabajo individual</strong> para los procesos de reflexión personal y elaboración del proyecto, y en <strong>pequeños grupos</strong> para compartir ideas y apoyarse entre iguales.</p>\n<p style=\"text-align: justify;\">Las actividades se desarrollarán principalmente en el <strong>aula ordinaria</strong>, así como en el aula de informática cuando sea necesario el uso de herramientas digitales para la creación de los productos.</p>\n<p style=\"text-align: justify;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777916233220-ynt9x6ymp</odePageId>
+      <odeBlockId>block-1777918800541-2t269mnf2</odeBlockId>
+      <blockName>Temporalización</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777916233220-ynt9x6ymp</odePageId>
+          <odeBlockId>block-1777918800541-2t269mnf2</odeBlockId>
+          <odeIdeviceId>idevice-1777918800537-hgykql0lv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La SdA se desarrollará durante el tercer trimestre, con una duración de 3 sesiones, organizadas de la siguiente manera:</p>
+<ul>
+<li>Sesión 1: Autoexploración (intereses, habilidades y fortalezas)</li>
+<li>Sesión 2: Definición de objetivos y creación del Vision Board</li>
+<li>Sesión 3: Finalización, exposición voluntaria de los videos explicativos y reflexión final</li>
+</ul>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777918800537-hgykql0lv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La SdA se desarrollará durante el tercer trimestre, con una duración de 3 sesiones, organizadas de la siguiente manera:</p>\n<ul>\n<li>Sesión 1: Autoexploración (intereses, habilidades y fortalezas)</li>\n<li>Sesión 2: Definición de objetivos y creación del Vision Board</li>\n<li>Sesión 3: Finalización, exposición voluntaria de los videos explicativos y reflexión final</li>\n</ul>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777916233220-ynt9x6ymp</odePageId>
+      <odeBlockId>block-1777919283367-uoc7ijxd6</odeBlockId>
+      <blockName>Productos del alumnado</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777916233220-ynt9x6ymp</odePageId>
+          <odeBlockId>block-1777919283367-uoc7ijxd6</odeBlockId>
+          <odeIdeviceId>idevice-1777919283364-aebweehsy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El alumnado elaborará una serie de productos que permitirán evidenciar su proceso de aprendizaje, combinando reflexión personal, creatividad y uso de herramientas digitales.</p>
+<p style="text-align: justify;">En primer lugar, cada alumno o alumna realizará una <strong>infografía interactiva</strong>, en la que recogerá de forma visual y organizada sus intereses, habilidades, fortalezas y primeras metas personales. Esta infografía incluirá elementos interactivos sencillos (como enlaces, iconos o códigos QR), que permitan ampliar la información o conectar con otros contenidos, favoreciendo así el desarrollo de la competencia digital.</p>
+<p style="text-align: justify;">A partir de este trabajo previo, el alumnado diseñará su <strong>Vision Board</strong> o tablero visual, que constituirá el producto central de la situación de aprendizaje. En él representará, mediante imágenes, palabras clave y elementos gráficos, sus sueños, aspiraciones y objetivos de futuro. Este producto permitirá integrar la reflexión personal con la expresión artística, facilitando una comprensión más significativa de su propio proyecto vital.</p>
+<p style="text-align: justify;">De forma complementaria, cada alumno o alumna elaborará un <strong>vídeo explicativo en el que presentará su Vision Board</strong>. En este vídeo deberá explicar de manera clara y personal las decisiones tomadas, los elementos incluidos y las metas que ha definido. Este proceso favorece el desarrollo de la expresión oral, la organización de ideas y la capacidad de comunicar de forma efectiva.</p>
+<p style="text-align: justify;">Además, el alumnado podrá realizar una exposición oral voluntaria en el aula, compartiendo su trabajo con el grupo. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777919283364-aebweehsy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El alumnado elaborará una serie de productos que permitirán evidenciar su proceso de aprendizaje, combinando reflexión personal, creatividad y uso de herramientas digitales.</p>\n<p style=\"text-align: justify;\">En primer lugar, cada alumno o alumna realizará una <strong>infografía interactiva</strong>, en la que recogerá de forma visual y organizada sus intereses, habilidades, fortalezas y primeras metas personales. Esta infografía incluirá elementos interactivos sencillos (como enlaces, iconos o códigos QR), que permitan ampliar la información o conectar con otros contenidos, favoreciendo así el desarrollo de la competencia digital.</p>\n<p style=\"text-align: justify;\">A partir de este trabajo previo, el alumnado diseñará su <strong>Vision Board</strong> o tablero visual, que constituirá el producto central de la situación de aprendizaje. En él representará, mediante imágenes, palabras clave y elementos gráficos, sus sueños, aspiraciones y objetivos de futuro. Este producto permitirá integrar la reflexión personal con la expresión artística, facilitando una comprensión más significativa de su propio proyecto vital.</p>\n<p style=\"text-align: justify;\">De forma complementaria, cada alumno o alumna elaborará un <strong>vídeo explicativo en el que presentará su Vision Board</strong>. En este vídeo deberá explicar de manera clara y personal las decisiones tomadas, los elementos incluidos y las metas que ha definido. Este proceso favorece el desarrollo de la expresión oral, la organización de ideas y la capacidad de comunicar de forma efectiva.</p>\n<p style=\"text-align: justify;\">Además, el alumnado podrá realizar una exposición oral voluntaria en el aula, compartiendo su trabajo con el grupo. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777916233220-ynt9x6ymp</odePageId>
+      <odeBlockId>block-1777920806045-rsczy37u7</odeBlockId>
+      <blockName>Herramientas</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777916233220-ynt9x6ymp</odePageId>
+          <odeBlockId>block-1777920806045-rsczy37u7</odeBlockId>
+          <odeIdeviceId>idevice-1777920806040-w5vwyo52f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Para el desarrollo de la SdA se utilizarán herramientas digitales accesibles que faciliten la creación de los productos y la organización del trabajo, como por ejemplo <strong>Canva, Genially, Power Point</strong>... para diseñar la infografía y el Vision Board.</p>
+<p style="text-align: justify;">Para el video explicativo, utilizará herramientas sencillas de grabación y edición de vídeo (como la cámara del dispositivo, <strong>Clipchamp</strong> o <strong>iMovie</strong>).</p>
+<p style="text-align: justify;">Para la comunicación y difusión de los trabajos, se utilizarán plataformas colaborativas, principalmente <strong>Microsoft Teams</strong>.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777920806040-w5vwyo52f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para el desarrollo de la SdA se utilizarán herramientas digitales accesibles que faciliten la creación de los productos y la organización del trabajo, como por ejemplo <strong>Canva, Genially, Power Point</strong>... para diseñar la infografía y el Vision Board.</p>\n<p style=\"text-align: justify;\">Para el video explicativo, utilizará herramientas sencillas de grabación y edición de vídeo (como la cámara del dispositivo, <strong>Clipchamp</strong> o <strong>iMovie</strong>).</p>\n<p style=\"text-align: justify;\">Para la comunicación y difusión de los trabajos, se utilizarán plataformas colaborativas, principalmente <strong>Microsoft Teams</strong>.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777915116683-rl5fock3g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777915116683-rl5fock3g</odePageId>
+      <odeBlockId>block-1777915123839-r2lkj5rbl</odeBlockId>
+      <blockName>Justificación</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777915116683-rl5fock3g</odePageId>
+          <odeBlockId>block-1777915123839-r2lkj5rbl</odeBlockId>
+          <odeIdeviceId>idevice-1777915123835-dtwersbc2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La Situación de Aprendizaje “VisualizARTE” tiene como finalidad ayudar al alumnado de 6º de Educación Primaria a conocerse mejor, reflexionar sobre sus intereses y comenzar a definir metas personales de cara a su futuro próximo, especialmente en el tránsito a la Educación Secundaria. A través de actividades de autoexploración y expresión creativa, se busca fomentar la autoestima, la motivación y la capacidad de toma de decisiones.</p>
+<p style="text-align: justify;">El impacto esperado de esta propuesta es el desarrollo de un alumnado más consciente de sus fortalezas, con mayor confianza en sí mismo y con herramientas básicas para planificar objetivos personales. Además, se pretende mejorar el bienestar emocional y favorecer un clima de aula positivo basado en el respeto, la escucha y la valoración de la diversidad.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777915123835-dtwersbc2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La Situación de Aprendizaje “VisualizARTE” tiene como finalidad ayudar al alumnado de 6º de Educación Primaria a conocerse mejor, reflexionar sobre sus intereses y comenzar a definir metas personales de cara a su futuro próximo, especialmente en el tránsito a la Educación Secundaria. A través de actividades de autoexploración y expresión creativa, se busca fomentar la autoestima, la motivación y la capacidad de toma de decisiones.</p>\n<p style=\"text-align: justify;\">El impacto esperado de esta propuesta es el desarrollo de un alumnado más consciente de sus fortalezas, con mayor confianza en sí mismo y con herramientas básicas para planificar objetivos personales. Además, se pretende mejorar el bienestar emocional y favorecer un clima de aula positivo basado en el respeto, la escucha y la valoración de la diversidad.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777915116683-rl5fock3g</odePageId>
+      <odeBlockId>block-1777916365977-11nuumqda</odeBlockId>
+      <blockName>Impacto esperado</blockName>
+      <iconName>stop</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777915116683-rl5fock3g</odePageId>
+          <odeBlockId>block-1777916365977-11nuumqda</odeBlockId>
+          <odeIdeviceId>idevice-1777916365975-l7vm7fka3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El impacto esperado de esta propuesta es la formación de un <strong>alumnado más consciente de sí mismo</strong>, capaz de establecer objetivos personales realistas y de afrontar nuevos retos con mayor seguridad. Asimismo, se busca mejorar el <strong>bienestar emocional</strong> y promover un clima de aula positivo, basado en el respeto, la escucha activa y la valoración de la diversidad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777916365975-l7vm7fka3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El impacto esperado de esta propuesta es la formación de un <strong>alumnado más consciente de sí mismo</strong>, capaz de establecer objetivos personales realistas y de afrontar nuevos retos con mayor seguridad. Asimismo, se busca mejorar el <strong>bienestar emocional</strong> y promover un clima de aula positivo, basado en el respeto, la escucha activa y la valoración de la diversidad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777915116683-rl5fock3g</odePageId>
+      <odeBlockId>block-1777916672228-vktrdnihr</odeBlockId>
+      <blockName>Relación de la SdA con los ODS y los Retos del SXXI</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777915116683-rl5fock3g</odePageId>
+          <odeBlockId>block-1777916672228-vktrdnihr</odeBlockId>
+          <odeIdeviceId>idevice-1777916672222-ot6m2bxww</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La SdA se alinea de forma directa con varios <strong>Objetivos de Desarrollo Sostenible:</strong></p>
+<p style="text-align: justify;">🟢<strong> ODS 3: Salud y bienestar</strong><br />Se trabaja el bienestar emocional mediante el autoconocimiento, la expresión de emociones y la construcción de una imagen positiva de sí mismo. Esto ayuda al alumnado a sentirse más seguro y preparado ante nuevos retos.</p>
+<p style="text-align: justify;"> <br /><strong>🔵 ODS 4: Educación de calidad</strong><br />Se propone un aprendizaje activo y significativo, centrado en el alumnado, donde cada persona reflexiona sobre su propio proceso y desarrolla competencias útiles para su vida.</p>
+<p style="text-align: justify;"><strong> </strong><br /><strong>🟠 ODS 10: Reducción de las desigualdades</strong><br />Las actividades son abiertas y adaptables, permitiendo que todo el alumnado participe según sus capacidades, intereses y ritmos, favoreciendo la inclusión y la igualdad de oportunidades.</p>
+<p style="text-align: justify;">Igualmente, en relación con los <strong>Retos del SXXI</strong> esta SdA responde a varios desafíos educativos actuales, preparando al alumnado para desenvolverse en una sociedad compleja, diversa y cambiante:</p>
+<ul>
+<li style="text-align: justify;"><strong>Autonomía personal: </strong>el alumnado aprende a tomar decisiones sobre su futuro y a marcarse objetivos propios.</li>
+<li style="text-align: justify;"><strong>Educación emocional: </strong>se desarrollan habilidades como la autoestima, la motivación y la gestión de emociones.</li>
+<li style="text-align: justify;"><strong>Pensamiento crítico y reflexión:</strong> a través de actividades de autoexploración, el alumnado analiza sus fortalezas y áreas de mejora.</li>
+<li style="text-align: justify;"><strong>Aprender a aprender:</strong> se fomenta la reflexión sobre cómo aprende cada persona, favoreciendo estrategias de mejora.</li>
+<li style="text-align: justify;"><strong>Competencia digital:</strong> se utilizan herramientas digitales para crear el Vision Board y expresar ideas de forma creativa.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777916672222-ot6m2bxww","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La SdA se alinea de forma directa con varios <strong>Objetivos de Desarrollo Sostenible:</strong></p>\n<p style=\"text-align: justify;\">🟢<strong> ODS 3: Salud y bienestar</strong><br />Se trabaja el bienestar emocional mediante el autoconocimiento, la expresión de emociones y la construcción de una imagen positiva de sí mismo. Esto ayuda al alumnado a sentirse más seguro y preparado ante nuevos retos.</p>\n<p style=\"text-align: justify;\"> <br /><strong>🔵 ODS 4: Educación de calidad</strong><br />Se propone un aprendizaje activo y significativo, centrado en el alumnado, donde cada persona reflexiona sobre su propio proceso y desarrolla competencias útiles para su vida.</p>\n<p style=\"text-align: justify;\"><strong> </strong><br /><strong>🟠 ODS 10: Reducción de las desigualdades</strong><br />Las actividades son abiertas y adaptables, permitiendo que todo el alumnado participe según sus capacidades, intereses y ritmos, favoreciendo la inclusión y la igualdad de oportunidades.</p>\n<p style=\"text-align: justify;\">Igualmente, en relación con los <strong>Retos del SXXI</strong> esta SdA responde a varios desafíos educativos actuales, preparando al alumnado para desenvolverse en una sociedad compleja, diversa y cambiante:</p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Autonomía personal: </strong>el alumnado aprende a tomar decisiones sobre su futuro y a marcarse objetivos propios.</li>\n<li style=\"text-align: justify;\"><strong>Educación emocional: </strong>se desarrollan habilidades como la autoestima, la motivación y la gestión de emociones.</li>\n<li style=\"text-align: justify;\"><strong>Pensamiento crítico y reflexión:</strong> a través de actividades de autoexploración, el alumnado analiza sus fortalezas y áreas de mejora.</li>\n<li style=\"text-align: justify;\"><strong>Aprender a aprender:</strong> se fomenta la reflexión sobre cómo aprende cada persona, favoreciendo estrategias de mejora.</li>\n<li style=\"text-align: justify;\"><strong>Competencia digital:</strong> se utilizan herramientas digitales para crear el Vision Board y expresar ideas de forma creativa.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777915258015-l3nakk53l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777915258015-l3nakk53l</odePageId>
+      <odeBlockId>block-1777921087777-pzlya9i5y</odeBlockId>
+      <blockName>Competencias clave (perfil de salida)</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777915258015-l3nakk53l</odePageId>
+          <odeBlockId>block-1777921087777-pzlya9i5y</odeBlockId>
+          <odeIdeviceId>idevice-1777921087773-rvkbht8nd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Esta Situación de Aprendizaje contribuye al desarrollo de varias competencias clave del perfil de salida del alumnado de Educación Primaria:</p>
+<ul>
+<li style="text-align: justify;"><strong>Competencia personal, social y de aprender a aprender:</strong> el alumnado reflexiona sobre sí mismo, identifica sus fortalezas y aprende a planificar objetivos personales.</li>
+<li style="text-align: justify;"><strong>Competencia en comunicación lingüística:</strong> se desarrolla a través de la expresión oral en el vídeo y la exposición, así como en la organización de ideas.</li>
+<li style="text-align: justify;"><strong>Competencia digital: </strong>se trabaja mediante el uso de herramientas digitales para crear la infografía, el Vision Board y el vídeo.</li>
+<li style="text-align: justify;"><strong>Competencia emprendedora: </strong>el alumnado toma decisiones sobre su futuro, establece metas y desarrolla iniciativa personal.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777921087773-rvkbht8nd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Esta Situación de Aprendizaje contribuye al desarrollo de varias competencias clave del perfil de salida del alumnado de Educación Primaria:</p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Competencia personal, social y de aprender a aprender:</strong> el alumnado reflexiona sobre sí mismo, identifica sus fortalezas y aprende a planificar objetivos personales.</li>\n<li style=\"text-align: justify;\"><strong>Competencia en comunicación lingüística:</strong> se desarrolla a través de la expresión oral en el vídeo y la exposición, así como en la organización de ideas.</li>\n<li style=\"text-align: justify;\"><strong>Competencia digital: </strong>se trabaja mediante el uso de herramientas digitales para crear la infografía, el Vision Board y el vídeo.</li>\n<li style=\"text-align: justify;\"><strong>Competencia emprendedora: </strong>el alumnado toma decisiones sobre su futuro, establece metas y desarrolla iniciativa personal.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777915258015-l3nakk53l</odePageId>
+      <odeBlockId>block-1777921285500-x2xqwxx1d</odeBlockId>
+      <blockName>Competencias específicas</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777915258015-l3nakk53l</odePageId>
+          <odeBlockId>block-1777921285500-x2xqwxx1d</odeBlockId>
+          <odeIdeviceId>idevice-1777921285495-uvkmq0g22</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En esta SdA se movilizan competencias específicas relacionadas con el desarrollo personal y la expresión:</p>
+<ul>
+<li style="text-align: justify;"><strong>CE1:</strong> Reflexionar sobre sus intereses, capacidades y necesidades personales.</li>
+<li style="text-align: justify;"><strong>CE2:</strong> Expresar ideas, emociones y proyectos personales utilizando diferentes lenguajes (visual, oral y digital).</li>
+<li style="text-align: justify;"><strong>CE3:</strong> Planificar objetivos personales sencillos de forma guiada, mostrando iniciativa y autonomía.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777921285495-uvkmq0g22","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En esta SdA se movilizan competencias específicas relacionadas con el desarrollo personal y la expresión:</p>\n<ul>\n<li style=\"text-align: justify;\"><strong>CE1:</strong> Reflexionar sobre sus intereses, capacidades y necesidades personales.</li>\n<li style=\"text-align: justify;\"><strong>CE2:</strong> Expresar ideas, emociones y proyectos personales utilizando diferentes lenguajes (visual, oral y digital).</li>\n<li style=\"text-align: justify;\"><strong>CE3:</strong> Planificar objetivos personales sencillos de forma guiada, mostrando iniciativa y autonomía.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777915258015-l3nakk53l</odePageId>
+      <odeBlockId>block-1777921339149-evt4tc9cx</odeBlockId>
+      <blockName>Saberes básicos</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777915258015-l3nakk53l</odePageId>
+          <odeBlockId>block-1777921339149-evt4tc9cx</odeBlockId>
+          <odeIdeviceId>idevice-1777921339143-gpi9qpw1p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Los saberes básicos que se integran en esta propuesta combinan conocimientos, habilidades y actitudes:</p>
+<ul>
+<li style="text-align: justify;">Autoconocimiento e identidad personal: reconocimiento de intereses, gustos y cualidades propias.</li>
+<li style="text-align: justify;">Identificación de fortalezas y áreas de mejora.</li>
+<li style="text-align: justify;">Expresión visual y creativa: uso de imágenes, símbolos y palabras clave.</li>
+<li style="text-align: justify;">Comunicación oral: exposición clara de ideas y experiencias.</li>
+<li style="text-align: justify;">Uso básico y responsable de herramientas digitales.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777921339143-gpi9qpw1p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Los saberes básicos que se integran en esta propuesta combinan conocimientos, habilidades y actitudes:</p>\n<ul>\n<li style=\"text-align: justify;\">Autoconocimiento e identidad personal: reconocimiento de intereses, gustos y cualidades propias.</li>\n<li style=\"text-align: justify;\">Identificación de fortalezas y áreas de mejora.</li>\n<li style=\"text-align: justify;\">Expresión visual y creativa: uso de imágenes, símbolos y palabras clave.</li>\n<li style=\"text-align: justify;\">Comunicación oral: exposición clara de ideas y experiencias.</li>\n<li style=\"text-align: justify;\">Uso básico y responsable de herramientas digitales.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777915258015-l3nakk53l</odePageId>
+      <odeBlockId>block-1777921400254-qetyk0kqn</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777915258015-l3nakk53l</odePageId>
+          <odeBlockId>block-1777921400254-qetyk0kqn</odeBlockId>
+          <odeIdeviceId>idevice-1777921400250-xcywucr60</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En la siguiente tabla se muestra la relación de las competencias, las competencias específicas y los criterios de evaluación del para esta actividad:</p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777921400250-xcywucr60","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En la siguiente tabla se muestra la relación de las competencias, las competencias específicas y los criterios de evaluación del para esta actividad:</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777917582598-wxjcjs4mb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777917582598-wxjcjs4mb</odePageId>
+      <odeBlockId>block-1777999291658-qpfc7xpld</odeBlockId>
+      <blockName>Metodologías</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777917582598-wxjcjs4mb</odePageId>
+          <odeBlockId>block-1777999291658-qpfc7xpld</odeBlockId>
+          <odeIdeviceId>idevice-1777999291653-s8dhlgn5a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Se utilizará principalmente el<strong> Aprendizaje Basado en Proyectos (ABP)</strong>, ya que el alumnado desarrolla un producto final significativo (Vision Board y vídeo) a partir de un proceso de reflexión y creación. Esta metodología permite que el aprendizaje sea activo, contextualizado y centrado en el alumnado.</p>
+<p style="text-align: justify;">El proceso parte de una situación cercana y significativa (reflexionar sobre uno mismo y el propio futuro), lo que favorece la motivación y la implicación. A lo largo de las sesiones, el alumnado va construyendo su aprendizaje mediante tareas progresivas (autoexploración, organización de ideas, creación de productos), hasta llegar al producto final.</p>
+<p style="text-align: justify;">Además, se incorporan:</p>
+<ul style="text-align: justify;">
+<li><strong>Aprendizaje cooperativo</strong> (intercambio de ideas)</li>
+<li><strong>Aprendizaje reflexivo</strong> (autoexploración)</li>
+<li><strong>Visual Thinking</strong> (expresión mediante imágenes)</li>
+</ul>
+<p style="text-align: justify;">Todo ello se desarrolla siguiendo los principios del Diseño Universal para el Aprendizaje (DUA), ofreciendo diferentes formas de participación, representación y expresión, adaptándose a la diversidad del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777999291653-s8dhlgn5a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Se utilizará principalmente el<strong> Aprendizaje Basado en Proyectos (ABP)</strong>, ya que el alumnado desarrolla un producto final significativo (Vision Board y vídeo) a partir de un proceso de reflexión y creación. Esta metodología permite que el aprendizaje sea activo, contextualizado y centrado en el alumnado.</p>\n<p style=\"text-align: justify;\">El proceso parte de una situación cercana y significativa (reflexionar sobre uno mismo y el propio futuro), lo que favorece la motivación y la implicación. A lo largo de las sesiones, el alumnado va construyendo su aprendizaje mediante tareas progresivas (autoexploración, organización de ideas, creación de productos), hasta llegar al producto final.</p>\n<p style=\"text-align: justify;\">Además, se incorporan:</p>\n<ul style=\"text-align: justify;\">\n<li><strong>Aprendizaje cooperativo</strong> (intercambio de ideas)</li>\n<li><strong>Aprendizaje reflexivo</strong> (autoexploración)</li>\n<li><strong>Visual Thinking</strong> (expresión mediante imágenes)</li>\n</ul>\n<p style=\"text-align: justify;\">Todo ello se desarrolla siguiendo los principios del Diseño Universal para el Aprendizaje (DUA), ofreciendo diferentes formas de participación, representación y expresión, adaptándose a la diversidad del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777920097870-wb9hq51an</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777920097870-wb9hq51an</odePageId>
+      <odeBlockId>block-1777999599107-vpw4gmh28</odeBlockId>
+      <blockName>La SdA en relación al centro</blockName>
+      <iconName>share</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777920097870-wb9hq51an</odePageId>
+          <odeBlockId>block-1777999599107-vpw4gmh28</odeBlockId>
+          <odeIdeviceId>idevice-1777999599102-tpungjxux</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Esta SdA se encuentra estrechamente vinculada con distintos planes y programas del centro educativo, contribuyendo a su desarrollo:</p>
+<ul>
+<li style="text-align: justify;"><strong>Plan de Acción Tutorial (PAT)</strong>: es el marco principal de esta propuesta, ya que se centra en el desarrollo personal, la orientación y el acompañamiento del alumnado.</li>
+<li style="text-align: justify;"><strong>Plan de Atención a la Diversidad (PAD)</strong>: se garantiza la inclusión mediante actividades flexibles y adaptadas a las características del alumnado, respetando ritmos y estilos de aprendizaje.</li>
+<li style="text-align: justify;"><strong>Plan Digital de Centro</strong>: se fomenta el uso responsable y creativo de herramientas digitales en la elaboración de los productos.</li>
+<li style="text-align: justify;"><strong>Programa de Bienestar Emocional:</strong> la SdA contribuye al desarrollo de la autoestima, la gestión emocional y el bienestar del alumnado.<br />De este modo, la propuesta no se presenta como una actividad aislada, sino integrada dentro del proyecto educativo del centro, reforzando sus líneas de actuación.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777999599102-tpungjxux","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Esta SdA se encuentra estrechamente vinculada con distintos planes y programas del centro educativo, contribuyendo a su desarrollo:</p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Plan de Acción Tutorial (PAT)</strong>: es el marco principal de esta propuesta, ya que se centra en el desarrollo personal, la orientación y el acompañamiento del alumnado.</li>\n<li style=\"text-align: justify;\"><strong>Plan de Atención a la Diversidad (PAD)</strong>: se garantiza la inclusión mediante actividades flexibles y adaptadas a las características del alumnado, respetando ritmos y estilos de aprendizaje.</li>\n<li style=\"text-align: justify;\"><strong>Plan Digital de Centro</strong>: se fomenta el uso responsable y creativo de herramientas digitales en la elaboración de los productos.</li>\n<li style=\"text-align: justify;\"><strong>Programa de Bienestar Emocional:</strong> la SdA contribuye al desarrollo de la autoestima, la gestión emocional y el bienestar del alumnado.<br />De este modo, la propuesta no se presenta como una actividad aislada, sino integrada dentro del proyecto educativo del centro, reforzando sus líneas de actuación.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777920109590-2dm288h2p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777920109590-2dm288h2p</odePageId>
+      <odeBlockId>block-1777999993908-3d51rig8e</odeBlockId>
+      <blockName>Más alla de la SdA</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777920109590-2dm288h2p</odePageId>
+          <odeBlockId>block-1777999993908-3d51rig8e</odeBlockId>
+          <odeIdeviceId>idevice-1777999993903-hd54go15l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Esta Situación de Aprendizaje puede enriquecerse mediante actividades complementarias que amplían y refuerzan los aprendizajes trabajados en el aula:</p>
+<ul>
+<li style="text-align: justify;">Charlas o talleres de orientación académica, que ayuden al alumnado a conocer mejor las opciones educativas futuras.</li>
+<li style="text-align: justify;">Actividades de transición a Secundaria, como visitas al instituto o encuentros con alumnado de cursos superiores.</li>
+<li style="text-align: justify;">Talleres de desarrollo personal, centrados en la autoestima, la motivación o la gestión emocional.</li>
+<li style="text-align: justify;">Exposición de los trabajos del alumnado, ya sea en el aula, en espacios del centro o en formato digital, favoreciendo el reconocimiento y la valoración del esfuerzo realizado.</li>
+</ul>
+<p style="text-align: justify;">Estas actividades permiten dar continuidad a la SdA, reforzar su impacto y conectar el aprendizaje con el entorno educativo y social del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777999993903-hd54go15l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Esta Situación de Aprendizaje puede enriquecerse mediante actividades complementarias que amplían y refuerzan los aprendizajes trabajados en el aula:</p>\n<ul>\n<li style=\"text-align: justify;\">Charlas o talleres de orientación académica, que ayuden al alumnado a conocer mejor las opciones educativas futuras.</li>\n<li style=\"text-align: justify;\">Actividades de transición a Secundaria, como visitas al instituto o encuentros con alumnado de cursos superiores.</li>\n<li style=\"text-align: justify;\">Talleres de desarrollo personal, centrados en la autoestima, la motivación o la gestión emocional.</li>\n<li style=\"text-align: justify;\">Exposición de los trabajos del alumnado, ya sea en el aula, en espacios del centro o en formato digital, favoreciendo el reconocimiento y la valoración del esfuerzo realizado.</li>\n</ul>\n<p style=\"text-align: justify;\">Estas actividades permiten dar continuidad a la SdA, reforzar su impacto y conectar el aprendizaje con el entorno educativo y social del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777920122108-1za9ehufw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Atribución y descarga</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>7. Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777920122108-1za9ehufw</odePageId>
+      <odeBlockId>block-1778000228451-akkvfmbfw</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777920122108-1za9ehufw</odePageId>
+          <odeBlockId>block-1778000228451-akkvfmbfw</odeBlockId>
+          <odeIdeviceId>idevice-1778000228447-1o6v3w7f9</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">VisualizARTE</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Concrección curricular de la SdA</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Verónica Hevia Roces</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>
+<p style="text-align: center;"><br></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/mceclip1.png"></p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
